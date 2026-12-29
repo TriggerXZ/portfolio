@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Generate Changelog logo">
+  <path d="M36 22V98" stroke="currentColor" stroke-width="4.5"/>
+  <path d="M36 44H60M36 64H86M36 84H72" stroke="currentColor" stroke-width="4"/>
+  <rect x="28" y="36" width="16" height="16" fill="#234E8C" transform="rotate(45 36 44)"/>
+  <circle cx="86" cy="64" r="6" fill="#234E8C"/>
+  <circle cx="36" cy="84" r="6" fill="currentColor"/>
+</svg>

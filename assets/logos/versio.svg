@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Versio logo">
+  <rect x="24" y="24" width="46" height="60" stroke="currentColor" stroke-width="3.5" opacity="0.42"/>
+  <rect x="50" y="36" width="46" height="60" stroke="currentColor" stroke-width="4.5"/>
+  <path d="M60 54H86" stroke="#8F6412" stroke-width="4"/>
+  <path d="M60 66H78" stroke="currentColor" stroke-width="3.5" opacity="0.8"/>
+  <path d="M60 78H86" stroke="#8F6412" stroke-width="3.5" opacity="0.65"/>
+  <path d="M35 44L41 50L52 38" stroke="#8F6412" stroke-width="4" stroke-linecap="square"/>
+</svg>
