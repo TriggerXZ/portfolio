@@ -351,8 +351,9 @@ code {
   gap: 11px;
   flex-shrink: 0;
 }
-.brand-mark { width: 48px; height: 32px; flex-shrink: 0; transition: transform var(--t-fast) var(--ease); }
-.brand-mark-xs { width: 42px; height: 28px; }
+.brand-mark { width: 58px; height: 24px; color: var(--ink); flex-shrink: 0; transition: transform var(--t-fast) var(--ease); }
+.brand-mark-xs { width: 48px; height: 20px; color: var(--ink); }
+.brand-mark svg, .brand-mark-xs svg { width: 100%; height: 100%; }
 .brand:hover .brand-mark { transform: scale(1.06); }
 .brand-text {
   font-family: var(--font-disp);

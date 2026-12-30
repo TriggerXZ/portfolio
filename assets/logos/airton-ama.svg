@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" role="img" aria-label="Airton Márquez Abril monograma AMA">
-  <rect width="240" height="160" fill="#151412"/>
-  <rect x="14" y="14" width="212" height="132" stroke="#C89A3B" stroke-width="2.5" opacity="0.7"/>
-  <text x="120" y="102" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="76" font-weight="600" letter-spacing="6" fill="#F7F5F0">A<tspan fill="#C89A3B">M</tspan>A</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" fill="none" role="img" aria-label="AMA — Airton Márquez Abril">
+  <!-- Left A (exact parallel slope) -->
+  <path d="M130 0H192L66 280H4Z" fill="currentColor"/>
+  <path d="M112 166H186V213H91Z" fill="currentColor"/>
+  <!-- Center M (mirror-symmetric around x=360) -->
+  <path d="M206 280V0H272L360 169L448 0H514V280H459V102L383 241H337L261 102V280Z" fill="currentColor"/>
+  <!-- Right A -->
+  <path d="M528 0H590L716 280H654Z" fill="currentColor"/>
+  <path d="M534 166H608L629 213H534Z" fill="currentColor"/>
 </svg>

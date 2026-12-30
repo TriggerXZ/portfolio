@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 80" fill="none">
-  <rect width="116" height="80" rx="4" fill="#151412"/>
-  <rect x="6" y="6" width="104" height="68" stroke="#C89A3B" stroke-width="2" opacity="0.65"/>
-  <text x="58" y="52" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" letter-spacing="2" fill="#F7F5F0">A<tspan fill="#C89A3B">M</tspan>A</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="48" fill="#151412"/>
+  <g transform="translate(46, 174) scale(0.583333)">
+    <path d="M130 0H192L66 280H4Z" fill="#F7F5F0"/>
+    <path d="M112 166H186V213H91Z" fill="#F7F5F0"/>
+    <path d="M206 280V0H272L360 169L448 0H514V280H459V102L383 241H337L261 102V280Z" fill="#F7F5F0"/>
+    <path d="M528 0H590L716 280H654Z" fill="#F7F5F0"/>
+    <path d="M534 166H608L629 213H534Z" fill="#F7F5F0"/>
+  </g>
 </svg>

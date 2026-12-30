@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" fill="none" role="img" aria-label="AMA — Airton Márquez Abril (acento bronce)">
+  <!-- Left A (seamless crossbar flush with inner diagonal) -->
+  <path d="M130 0H192L66 280H4Z" fill="#151412"/>
+  <path d="M117.3 166H186V213H96.1Z" fill="#8F6412"/>
+  <!-- Center M -->
+  <path d="M206 280V0H272L360 169L448 0H514V280H459V102L383 241H337L261 102V280Z" fill="#151412"/>
+  <!-- Right A (exact mirror) -->
+  <path d="M528 0H590L716 280H654Z" fill="#151412"/>
+  <path d="M534 166H602.7L623.9 213H534Z" fill="#8F6412"/>
+</svg>
