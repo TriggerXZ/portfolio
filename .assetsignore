@@ -1,0 +1,20 @@
+# Project and dev files excluded from Cloudflare Workers static assets
+.git
+.github
+.gitignore
+.assetsignore
+.cloudflare
+node_modules
+package.json
+pnpm-lock.yaml
+cloudflare.config.ts
+cv_generator.py
+README.md
+
+# Static fonts only used by cv_generator.py (site uses variable fonts)
+assets/fonts/Fraunces-500.ttf
+assets/fonts/Fraunces-600.ttf
+assets/fonts/Inter-400.ttf
+assets/fonts/Inter-500.ttf
+assets/fonts/Inter-600.ttf
+assets/fonts/Inter-700.ttf

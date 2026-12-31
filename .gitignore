@@ -1,3 +1,7 @@
-# CVs — se mantienen SOLO en local / Netlify (drag & drop), nunca en GitHub
+# CVs — se mantienen SOLO en local / deploy, nunca en GitHub
 assets/CV-Airton-Marquez.pdf
 assets/CV-Airton-Marquez-EN.pdf
+
+# Dependencies and Cloudflare CLI state
+node_modules/
+.cloudflare/
