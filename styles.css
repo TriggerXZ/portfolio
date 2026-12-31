@@ -43,6 +43,9 @@
   --plate-profit:  #1B2420;
   --plate-caja:    #EAE4D8;
   --plate-flutter: #DFE7EE;
+  --plate-apex:    #E6E9E4;
+  --plate-brava:   #EAEFD9;
+  --plate-drysma:  #11221A;
   --plate-joan:    #E4ECE6;
   --plate-versio:  #EFEAE0;
   --plate-bq:      #E9E5F0;
@@ -1047,6 +1050,9 @@ code {
 .plate-profit  { background: var(--plate-profit);  color: var(--paper); }
 .plate-caja    { background: var(--plate-caja);    color: var(--ink); }
 .plate-flutter { background: var(--plate-flutter); color: #13202B; }
+.plate-apex    { background: var(--plate-apex);    color: #171A17; }
+.plate-brava   { background: var(--plate-brava);   color: #181F12; }
+.plate-drysma  { background: var(--plate-drysma);  color: var(--paper); }
 .plate-joan    { background: var(--plate-joan);    color: #15211B; }
 .plate-versio  { background: var(--plate-versio);  color: var(--ink); }
 .plate-bq      { background: var(--plate-bq);      color: #1B1526; }
@@ -1076,7 +1082,8 @@ code {
   border: 1px solid rgba(21, 20, 18, 0.16);
   background: var(--paper);
 }
-.plate-scooter .site-shot { border-color: rgba(247, 245, 240, 0.22); }
+.plate-scooter .site-shot,
+.plate-drysma .site-shot { border-color: rgba(247, 245, 240, 0.22); }
 .site-shot img {
   display: block;
   width: 100%;

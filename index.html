@@ -222,7 +222,7 @@
           </p>
 
           <p class="founder-stack">
-            <span>Herramientas:</span> Astro · JavaScript · TypeScript · HTML/CSS · Python · Bash · SQL · Vercel · Netlify · Render
+            <span>Herramientas:</span> Astro · Next.js · SvelteKit · React · TypeScript · Tailwind CSS · Python · SQL · Turso · Cloudflare Workers
           </p>
         </div>
 
@@ -393,7 +393,7 @@
       </div>
     </section>
 
-    <!-- =============== 03 · TRABAJO SELECCIONADO (4 casos enfocados) =============== -->
+    <!-- =============== 03 · TRABAJO SELECCIONADO (7 casos seleccionados) =============== -->
     <section id="trabajo" class="section section-stone">
       <div class="container">
         <header class="section-head reveal">
@@ -402,43 +402,32 @@
             <h2 class="section-title">Proyectos y ecosistemas</h2>
           </div>
           <p class="section-desc">
-            Selección directa de productos funcionales y soluciones construidas por
+            Selección directa de plataformas SaaS, aplicaciones y soluciones en producción construidas por
             <strong>Airton Márquez Abril</strong>, sin rellenos ni duplicaciones.
           </p>
         </header>
 
         <div class="filter-tabs reveal" role="tablist" aria-label="Filtrar proyectos">
           <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-work-filter="all">Todo</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-work-filter="ecosistema">Ecosistema</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-work-filter="sistemas">Sistemas y SaaS</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-work-filter="productos">Apps</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-work-filter="web">Sitios web</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-work-filter="productos">Productos</button>
         </div>
 
         <div class="work-list" id="workList">
           <!-- 1. Ecosistema ScooterCoop (Web + Profit + Gestión de Caja + App móvil) -->
-          <article class="work-item reveal" data-work-cat="ecosistema">
+          <article class="work-item reveal" data-work-cat="sistemas">
             <div class="work-plate plate-scooter">
               <div class="plate-head">
                 <span class="plate-num">AMA · Caso 01</span>
                 <span class="plate-kind">Ecosistema operativo</span>
               </div>
-              <div class="plate-sheet sheet-dark">
-                <span class="sheet-eyebrow">Malecón del Río · Barranquilla</span>
-                <div class="sheet-title">Suite ScooterCoop</div>
-                <div class="sheet-rows">
-                  <div class="sheet-row"><span>01 · Web pública</span><strong>Reservas y planes</strong></div>
-                  <div class="sheet-row"><span>02 · ScooterProfit</span><strong>Rentabilidad (Next.js)</strong></div>
-                  <div class="sheet-row"><span>03 · Gestión de Caja</span><strong>Cierre diario (React + Express)</strong></div>
-                  <div class="sheet-row"><span>04 · Scooter Alquiler</span><strong>App móvil (Flutter + SQL)</strong></div>
-                </div>
-                <div class="sheet-foot">
-                  <span>Sistema propio end-to-end</span>
-                  <span class="sheet-status">4 módulos</span>
-                </div>
-              </div>
+              <a class="site-shot" href="https://scootercoop.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir sitio web de ScooterCoop">
+                <img src="assets/previews/scootercoop.png" alt="Captura real del sitio web ScooterCoop — Alquiler de scooters eléctricos en el Gran Malecón de Barranquilla" width="1440" height="900" loading="lazy">
+              </a>
               <div class="plate-bottom">
-                <span>ScooterCoop Ecosystem</span>
-                <span>2025 – Actual</span>
+                <span>scootercoop.amasoftware.workers.dev</span>
+                <span>En vivo</span>
               </div>
             </div>
 
@@ -452,7 +441,7 @@
               </p>
 
               <div class="eco-modules" aria-label="Módulos del ecosistema">
-                <div class="eco-mod"><strong>Web de reservas</strong><span>Astro · Tailwind · Nodemailer</span></div>
+                <div class="eco-mod"><strong>Web de reservas</strong><span>Astro · Tailwind · Cloudflare Workers</span></div>
                 <div class="eco-mod"><strong>ScooterProfit</strong><span>Next.js · Radix UI · GSAP</span></div>
                 <div class="eco-mod"><strong>Gestión de Caja</strong><span>React · Express · @dnd-kit</span></div>
                 <div class="eco-mod"><strong>Scooter Alquiler</strong><span>Flutter · Dart · SQL</span></div>
@@ -466,25 +455,121 @@
               </dl>
 
               <div class="work-actions">
-                <span class="status-note">Web principal offline temporalmente</span>
+                <a class="btn btn-dark btn-sm" href="https://scootercoop.amasoftware.workers.dev/" target="_blank" rel="noopener">Visitar sitio ↗</a>
                 <a class="btn btn-outline btn-sm" href="https://github.com/TriggerXZ/ScooterCoop" target="_blank" rel="noopener">Ver código ↗</a>
                 <button class="link-arrow" type="button" data-open-brief="MVPs y software a medida">Cotizar ecosistema →</button>
               </div>
             </div>
           </article>
 
-          <!-- 2. Joan Collante — Captura real del sitio publicado -->
-          <article class="work-item work-reverse reveal" data-work-cat="web">
-            <div class="work-plate plate-joan">
+          <!-- 2. ApexFitness — SaaS de gestión para gimnasios -->
+          <article class="work-item work-reverse reveal" data-work-cat="sistemas">
+            <div class="work-plate plate-apex">
               <div class="plate-head">
                 <span class="plate-num">AMA · Caso 02</span>
+                <span class="plate-kind">SaaS · Gestión operativa</span>
+              </div>
+              <a class="site-shot" href="https://apexfitness.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir plataforma ApexFitness">
+                <img src="assets/previews/apexfitness.png" alt="Captura real de ApexFitness — Plataforma SaaS de gestión diaria para gimnasios" width="1440" height="900" loading="lazy">
+              </a>
+              <div class="plate-bottom">
+                <span>apexfitness.amasoftware.workers.dev</span>
+                <span>En vivo</span>
+              </div>
+            </div>
+
+            <div class="work-body">
+              <p class="work-meta">SaaS multi-tenant · Producto AMA</p>
+              <h3>ApexFitness · Gestión para gimnasios</h3>
+              <p class="work-text">
+                Plataforma SaaS para controlar la operación diaria de gimnasios desde cualquier
+                dispositivo: gestión de socios y membresías, ventas de tienda con alertas de stock,
+                control de ingresos y egresos, arqueo de caja por turno y suscripciones con Wompi.
+              </p>
+              <p class="work-stack">SvelteKit · TypeScript · Tailwind CSS · Drizzle · Turso · Better Auth · Wompi · Cloudflare Workers</p>
+              <div class="work-actions">
+                <a class="btn btn-dark btn-sm" href="https://apexfitness.amasoftware.workers.dev/" target="_blank" rel="noopener">Visitar plataforma ↗</a>
+                <button class="link-arrow" type="button" data-open-brief="MVPs y software a medida">Cotizar SaaS →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. BRAVA — Agenda y tareas sin ruido -->
+          <article class="work-item reveal" data-work-cat="productos">
+            <div class="work-plate plate-brava">
+              <div class="plate-head">
+                <span class="plate-num">AMA · Caso 03</span>
+                <span class="plate-kind">App web &amp; móvil · Productividad</span>
+              </div>
+              <a class="site-shot" href="https://brava.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir aplicación BRAVA">
+                <img src="assets/previews/brava.png" alt="Captura real de BRAVA — Aplicación de agenda, calendario y tareas sin ruido" width="1440" height="900" loading="lazy">
+              </a>
+              <div class="plate-bottom">
+                <span>brava.amasoftware.workers.dev</span>
+                <span>En vivo</span>
+              </div>
+            </div>
+
+            <div class="work-body">
+              <p class="work-meta">Producto digital · Local-first &amp; Cloud</p>
+              <h3>BRAVA · Agenda y tareas</h3>
+              <p class="work-text">
+                Espacio de organización diaria que reúne bloques de tiempo, calendario mensual y
+                semanal y lista de pendientes en cuatro vistas enfocadas. Permite empezar al
+                instante en modo local sin registro o sincronizar entre dispositivos con cuenta y app Android.
+              </p>
+              <p class="work-stack">Next.js · React · TypeScript · Tailwind CSS · Zustand · Turso · Capacitor · Cloudflare Workers</p>
+              <div class="work-actions">
+                <a class="btn btn-dark btn-sm" href="https://brava.amasoftware.workers.dev/" target="_blank" rel="noopener">Abrir app ↗</a>
+                <button class="link-arrow" type="button" data-open-brief="MVPs y software a medida">Cotizar producto →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Drysma — Plataforma educativa bilingüe ES/PT -->
+          <article class="work-item work-reverse reveal" data-work-cat="sistemas">
+            <div class="work-plate plate-drysma">
+              <div class="plate-head">
+                <span class="plate-num">AMA · Caso 04</span>
+                <span class="plate-kind">EdTech · Plataforma a medida</span>
+              </div>
+              <a class="site-shot" href="https://drysma.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir plataforma educativa Drysma">
+                <img src="assets/previews/drysma.png" alt="Captura real de Drysma — Plataforma educativa bilingüe de portugués brasileño" width="1440" height="900" loading="lazy">
+              </a>
+              <div class="plate-bottom">
+                <span>drysma.amasoftware.workers.dev</span>
+                <span>En vivo</span>
+              </div>
+            </div>
+
+            <div class="work-body">
+              <p class="work-meta">Aula virtual bilingüe · ES / PT</p>
+              <h3>Drysma · Plataforma de portugués</h3>
+              <p class="work-text">
+                Aula virtual bilingüe en español y portugués brasileño (niveles A1–B2) diseñada a
+                medida para gestionar estudiantes, seguimiento de progreso académico, exportación
+                de reportes en PDF y Excel y acceso controlado mediante código de invitación.
+              </p>
+              <p class="work-stack">Next.js · TypeScript · next-intl · Drizzle · Turso · Better Auth · Cloudflare Workers</p>
+              <div class="work-actions">
+                <a class="btn btn-dark btn-sm" href="https://drysma.amasoftware.workers.dev/" target="_blank" rel="noopener">Abrir plataforma ↗</a>
+                <button class="link-arrow" type="button" data-open-brief="MVPs y software a medida">Cotizar plataforma →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Joan Collante — Captura real del sitio publicado -->
+          <article class="work-item reveal" data-work-cat="web">
+            <div class="work-plate plate-joan">
+              <div class="plate-head">
+                <span class="plate-num">AMA · Caso 05</span>
                 <span class="plate-kind">Sitio bilingüe · Salud</span>
               </div>
-              <a class="site-shot" href="https://joan-collante-fisioterapia.vercel.app/es/" target="_blank" rel="noopener" aria-label="Abrir sitio de Joan Collante Fisioterapia">
+              <a class="site-shot" href="https://physio-restore.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir sitio de Joan Collante Fisioterapia">
                 <img src="assets/previews/joan-collante.png" alt="Captura real del sitio web Joan Collante — Restauración Física Integral" width="1680" height="1050" loading="lazy">
               </a>
               <div class="plate-bottom">
-                <span>joan-collante-fisioterapia.vercel.app</span>
+                <span>physio-restore.amasoftware.workers.dev</span>
                 <span>En vivo</span>
               </div>
             </div>
@@ -497,26 +582,26 @@
                 clara por tipo de servicio, jerarquía de lectura limpia y agendamiento inmediato
                 por WhatsApp.
               </p>
-              <p class="work-stack">Astro · Tailwind CSS · GSAP · Lenis · Swiper · Vercel</p>
+              <p class="work-stack">Astro · Tailwind CSS · GSAP · Lenis · Swiper · Cloudflare Workers</p>
               <div class="work-actions">
-                <a class="btn btn-dark btn-sm" href="https://joan-collante-fisioterapia.vercel.app/es/" target="_blank" rel="noopener">Visitar sitio ↗</a>
+                <a class="btn btn-dark btn-sm" href="https://physio-restore.amasoftware.workers.dev/" target="_blank" rel="noopener">Visitar sitio ↗</a>
                 <button class="link-arrow" type="button" data-open-brief="Sitio web comercial">Cotizar sitio →</button>
               </div>
             </div>
           </article>
 
-          <!-- 3. Versio — Captura real (en evolución) -->
-          <article class="work-item reveal" data-work-cat="productos">
+          <!-- 6. Versio — Captura real (en evolución) -->
+          <article class="work-item work-reverse reveal" data-work-cat="productos">
             <div class="work-plate plate-versio">
               <div class="plate-head">
-                <span class="plate-num">AMA · Caso 03</span>
+                <span class="plate-num">AMA · Caso 06</span>
                 <span class="plate-kind">Utilidad web · En evolución</span>
               </div>
-              <a class="site-shot" href="https://verzi.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir herramienta Versio">
+              <a class="site-shot" href="https://versio.amasoftware.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir herramienta Versio">
                 <img src="assets/previews/versio.png" alt="Captura real de la aplicación web Versio — Comparador de documentos local" width="1440" height="900" loading="lazy">
               </a>
               <div class="plate-bottom">
-                <span>verzi.netlify.app</span>
+                <span>versio.amasoftware.workers.dev</span>
                 <span>En evolución</span>
               </div>
             </div>
@@ -530,19 +615,19 @@
                 <code>.xlsx</code>. Procesamiento 100% local en el navegador: ningún archivo
                 sale del equipo.
               </p>
-              <p class="work-stack">React · Vite · Tailwind CSS · Framer Motion · pdfjs-dist · mammoth</p>
+              <p class="work-stack">React · Vite · Tailwind CSS · Framer Motion · pdfjs-dist · mammoth · Cloudflare Workers</p>
               <div class="work-actions">
-                <a class="btn btn-dark btn-sm" href="https://verzi.netlify.app/" target="_blank" rel="noopener">Abrir herramienta ↗</a>
+                <a class="btn btn-dark btn-sm" href="https://versio.amasoftware.workers.dev/" target="_blank" rel="noopener">Abrir herramienta ↗</a>
                 <a class="btn btn-outline btn-sm" href="https://github.com/TriggerXZ/versio" target="_blank" rel="noopener">Código</a>
               </div>
             </div>
           </article>
 
-          <!-- 4. BQ Anime — Catálogo multimedia -->
-          <article class="work-item work-reverse reveal" data-work-cat="productos">
+          <!-- 7. BQ Anime — Catálogo multimedia -->
+          <article class="work-item reveal" data-work-cat="productos">
             <div class="work-plate plate-bq">
               <div class="plate-head">
-                <span class="plate-num">AMA · Caso 04</span>
+                <span class="plate-num">AMA · Caso 07</span>
                 <span class="plate-kind">Catálogo web · Multimedia</span>
               </div>
               <div class="plate-sheet sheet-dark">
